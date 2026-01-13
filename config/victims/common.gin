@@ -1,0 +1,2 @@
+VictimConfig.session_lifecycle = 10.0
+VictimConfig.n_gpus = 1

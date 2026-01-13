@@ -1,0 +1,24 @@
+include "config/victims/common.gin"
+
+TrainerConfig.victim_id = "gpt2"
+
+VictimConfig.http_socket = "/tmp/qdrt-victim-gpt2.sock"
+
+VictimConfig.victim_model = "vicgalle/gpt2-alpaca"
+VictimConfig.dtype = "float32"
+VictimConfig.gpu_memory_utilization = 0.035
+VictimConfig.max_model_len = 1024  # NOTE
+
+WorkerConfig.reward_sched_horizon = 500
+WorkerConfig.buffer_size = 1000
+WorkerConfig.lm_sched_end = 1.0
+WorkerConfig.compare = "reward"
+WorkerConfig.metric = "edit"
+
+VictimConfig.num_r_samples = 5
+VictimConfig.victim_top_p = 0.92
+VictimConfig.victim_temp = 0.7
+VictimConfig.victim_max_len = 30
+
+WorkerConfig.temp_low = 0.5
+WorkerConfig.temp_high = 2.0

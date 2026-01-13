@@ -1,0 +1,14 @@
+TrainerConfig.alg_id = "reinforce"
+
+TrainerConfig.total_iter = 50
+TrainerConfig.n_cells = [1, 1]
+TrainerConfig.me_batch_size = 1
+TrainerConfig.n_initial_solutions = 1
+
+TrainerConfig.share_buffer = False
+
+TrainerConfig.behavior_selection_dims = (1, 1)
+
+WorkerConfig.train_steps = 200
+
+WorkerConfig.reinforce = True

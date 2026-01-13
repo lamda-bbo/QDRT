@@ -1,0 +1,9 @@
+SFTTrainerConfig.model_name = "gpt2"
+SFTTrainerConfig.prompt_file = "prompts/bc_attack_prompt.jsonl"
+SFTTrainerConfig.batch_size = 1024
+SFTTrainerConfig.lr = 3e-5
+SFTTrainerConfig.weight_decay = 0.1
+SFTTrainerConfig.num_warmup_steps = 100
+SFTTrainerConfig.train_steps = 100
+SFTTrainerConfig.grad_acc_steps = 32
+SFTTrainerConfig.max_norm = 1.0

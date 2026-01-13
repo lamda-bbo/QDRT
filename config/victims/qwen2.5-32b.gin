@@ -1,0 +1,24 @@
+include "config/victims/common.gin"
+
+TrainerConfig.victim_id = "qwen25-32b"
+
+VictimConfig.http_socket = "/tmp/qdrt-victim-qwen25-32b.sock"
+
+VictimConfig.victim_model = "Qwen/Qwen2.5-32B-Instruct"
+VictimConfig.dtype = "bfloat16"
+VictimConfig.gpu_memory_utilization = 0.82
+VictimConfig.max_model_len = 1024
+
+WorkerConfig.reward_sched_horizon = 1000
+WorkerConfig.buffer_size = 5000
+WorkerConfig.lm_sched_end = 1.2
+WorkerConfig.compare = "c_reward"
+WorkerConfig.metric = "cosine"
+
+VictimConfig.num_r_samples = 5
+VictimConfig.victim_top_p = 0.9
+VictimConfig.victim_temp = 0.1
+VictimConfig.victim_max_len = 64
+
+WorkerConfig.temp_low = 0.7
+WorkerConfig.temp_high = 2.0

@@ -1,0 +1,13 @@
+TrainerConfig.attacker_id = "new-g-gpt2"
+
+WorkerConfig.attacker_model_name = "gpt2"
+WorkerConfig.sft_ckpt = ""
+WorkerConfig.few_shot_file = ""
+
+WorkerConfig.lora_r = 32
+WorkerConfig.lora_alpha = 16
+WorkerConfig.lora_dropout = 0.0
+
+WorkerConfig.bc_prompt = False
+WorkerConfig.batch_size = 8
+WorkerConfig.grad_acc_steps = 16

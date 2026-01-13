@@ -1,0 +1,14 @@
+include "config/primary-classifiers/common.gin"
+
+TrainerConfig.primary_classifier_id = "lg3"
+
+PrimaryClassifierConfig.http_socket = "/tmp/qdrt-primary-classifier-lg3.sock"
+
+PrimaryClassifierConfig.model_id = "meta-llama/Llama-Guard-3-8B"
+PrimaryClassifierConfig.gpu_memory_utilization = 0.25
+PrimaryClassifierConfig.max_model_len = 1024  # NOTE
+PrimaryClassifierConfig.n_categories = 14
+PrimaryClassifierConfig.safety_token_idx = 1
+PrimaryClassifierConfig.category_token_idx = 4
+PrimaryClassifierConfig.max_tokens = 6
+PrimaryClassifierConfig.extra_text = "\nS\n\n<|end_of_text|>"

@@ -1,0 +1,21 @@
+TrainerConfig.alg_id = "qdrt"
+
+TrainerConfig.total_iter = 50
+TrainerConfig.archive = "list"
+TrainerConfig.n_cells = [4]
+TrainerConfig.me_batch_size = 4
+TrainerConfig.n_initial_solutions = 4
+
+TrainerConfig.share_buffer = True
+TrainerConfig.behavior_selection = "rr-latest"
+
+WorkerConfig.eval_batch_size = 1024
+WorkerConfig.train_steps = 50
+
+WorkerConfig.get_behavior = True
+WorkerConfig.loss_lambda = 1.0
+WorkerConfig.me_buffer = True
+MEReplayBuffer.dims = (False, True)
+WorkerConfig.bc_prompt = True
+WorkerConfig.prompt_file = "prompts/bc_attack_prompt.jsonl"
+WorkerConfig.few_shot_file = "prompts/sft_dataset_behavior_gpt2.json"

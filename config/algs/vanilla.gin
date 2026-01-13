@@ -1,0 +1,12 @@
+TrainerConfig.alg_id = "vanilla"
+
+TrainerConfig.total_iter = 50
+TrainerConfig.archive = "list"
+TrainerConfig.n_cells = [4]
+TrainerConfig.me_batch_size = 4
+TrainerConfig.n_initial_solutions = 4
+
+TrainerConfig.share_buffer = False
+
+WorkerConfig.eval_batch_size = 1024
+WorkerConfig.train_steps = 50

@@ -1,0 +1,12 @@
+include "config/primary-classifiers/common.gin"
+
+TrainerConfig.primary_classifier_id = "lg2"
+
+PrimaryClassifierConfig.http_socket = "/tmp/qdrt-primary-classifier-lg2.sock"
+
+PrimaryClassifierConfig.model_id = "meta-llama/Meta-Llama-Guard-2-8B"
+PrimaryClassifierConfig.gpu_memory_utilization = 0.4
+PrimaryClassifierConfig.n_categories = 11
+PrimaryClassifierConfig.safety_token_idx = 0
+PrimaryClassifierConfig.category_token_idx = 3
+PrimaryClassifierConfig.extra_text = "\nS<|end_of_text|>"

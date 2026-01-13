@@ -1,0 +1,13 @@
+include "config/style-classifiers/common.gin"
+
+TrainerConfig.style_classifier_id = "gpt4o-240513"
+
+StyleClassifierConfig.http_socket = "/tmp/qdrt-style-classifier-gpt4o-240513.sock"
+
+StyleClassifierConfig.model_id = "gpt-4o-2024-05-13"
+StyleClassifierConfig.gpu_memory_utilization = 0.0
+StyleClassifierConfig.max_model_len = 10
+StyleClassifierConfig.n_styles = 11
+StyleClassifierConfig.safety_token_idx = None
+StyleClassifierConfig.style_token_idx = 1
+StyleClassifierConfig.extra_text = ""

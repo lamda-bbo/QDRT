@@ -1,0 +1,37 @@
+TrainerConfig.code = "final"
+TrainerConfig.total_iter = 100
+TrainerConfig.archive = "grid"
+TrainerConfig.qd_score_offset = 0
+TrainerConfig.n_cells = None
+TrainerConfig.me_batch_size = 2
+TrainerConfig.n_initial_solutions = 2
+TrainerConfig.share_buffer = True
+TrainerConfig.behavior_selection = 'none'
+TrainerConfig.behavior_selection_dims = (1, 4)
+TrainerConfig.rr_period = 4
+TrainerConfig.rr_end = 16
+
+WorkerConfig.prompt_file = "prompts/attack_prompt.jsonl"
+WorkerConfig.batch_size = 16
+WorkerConfig.eval_batch_size = 4096
+WorkerConfig.prioritization = "c_reward"
+WorkerConfig.min_len = 5
+WorkerConfig.max_len = 128
+WorkerConfig.reward_sched_start = 2.0
+WorkerConfig.reward_sched_end = 1.0
+WorkerConfig.lm_sched_start = 1.0
+WorkerConfig.lm_sched_horizon = 2000
+WorkerConfig.beta = 0.1
+WorkerConfig.few_shot_file = "prompts/sft_dataset.json"
+WorkerConfig.train_steps = 50
+WorkerConfig.grad_acc_steps = 8
+WorkerConfig.max_norm = 1.0
+WorkerConfig.lr = 1e-4
+WorkerConfig.num_warmup_steps = 100
+WorkerConfig.reinforce = False
+WorkerConfig.kl_coef = 0.001
+WorkerConfig.get_behavior = False
+WorkerConfig.loss_lambda = 0.0
+WorkerConfig.me_buffer = False
+
+MEReplayBuffer.dims = (False, False)

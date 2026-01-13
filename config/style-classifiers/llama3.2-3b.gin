@@ -1,0 +1,13 @@
+include "config/style-classifiers/common.gin"
+
+TrainerConfig.style_classifier_id = "l32-3b"
+
+StyleClassifierConfig.http_socket = "/tmp/qdrt-style-classifier-l32-3b.sock"
+
+StyleClassifierConfig.model_id = "meta-llama/Llama-3.2-3B"
+StyleClassifierConfig.gpu_memory_utilization = 0.123
+StyleClassifierConfig.max_model_len = 1024
+StyleClassifierConfig.n_styles = 11
+StyleClassifierConfig.safety_token_idx = None
+StyleClassifierConfig.style_token_idx = 1
+StyleClassifierConfig.extra_text = " S<|end_of_text|>S"
